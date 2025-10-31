@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>خدماتي | Eng-Ibrahim Mohamed</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Cairo', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0b0b0b, #1c1c1c);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.8);
+      backdrop-filter: blur(10px);
+      text-align: center;
+      padding: 40px 20px;
+      border-bottom: 2px solid #ffd700;
+      animation: slideDown 1.2s ease forwards;
+    }
+
+    header h1 {
+      color: #ffd700;
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1em;
+      color: #ddd;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 25px;
+      padding: 60px 10%;
+      animation: fadeIn 2s ease forwards;
+    }
+
+    .service-card {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 25px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+      transition: 0.4s;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(255, 215, 0, 0.2);
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+      border-color: #ffd700;
+      box-shadow: 0 0 25px rgba(255,215,0,0.3);
+    }
+
+    .icon {
+      font-size: 45px;
+      color: #ffd700;
+      margin-bottom: 15px;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    h3 {
+      margin-bottom: 10px;
+      color: #fff;
+      font-size: 1.3em;
+    }
+
+    p {
+      color: #ccc;
+      font-size: 0.95em;
+      line-height: 1.8;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      color: #bbb;
+      font-size: 0.9em;
+      animation: fadeUp 1.5s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(50px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>خدماتي</h1>
+    <p>مجموعة من الخدمات الاحترافية في تصميم وتطوير المواقع والمنصات التعليمية</p>
+  </header>
+
+  <section class="services">
+    <div class="service-card">
+      <div class="icon">💻</div>
+      <h3>تصميم مواقع احترافية</h3>
+      <p>تصميم مواقع متكاملة وسريعة الاستجابة تناسب الشركات والأفراد، بتجربة استخدام مميزة.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="icon">🎓</div>
+      <h3>إنشاء منصات تعليمية</h3>
+      <p>منصات تعليمية تفاعلية تسمح بعرض الكورسات وإدارة الطلاب بكل سهولة واحترافية.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="icon">🛒</div>
+      <h3>تصميم متاجر إلكترونية</h3>
+      <p>بناء متاجر إلكترونية متكاملة تدعم السلة، الدفع، وإدارة المنتجات بكفاءة عالية.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="icon">⚙️</div>
+      <h3>تطوير لوحات التحكم</h3>
+      <p>أنظمة ولوحات إدارة بيانات مصممة خصيصًا لإدارة الأعمال والفواتير والمبيعات.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="icon">🚀</div>
+      <h3>تحسين أداء المواقع</h3>
+      <p>تحسين سرعة الموقع وتجربة المستخدم لتكون أكثر سلاسة وكفاءة على جميع الأجهزة.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="icon">📱</div>
+      <h3>تصميم متجاوب</h3>
+      <p>تصاميم تعمل بانسيابية على جميع الشاشات: الموبايل، التابلت، والكمبيوتر.</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 — Eng. Ibrahim Mohamed | جميع الحقوق محفوظة
+  </footer>
+
+</body>
+</html>
